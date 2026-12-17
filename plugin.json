@@ -1,0 +1,8 @@
+{
+  "name": "uncategorized-collection",
+  "common_name": "Uncategorized Collection",
+  "description": "Adds an Uncategorized collection to the Collections page in Big Picture and desktop mode.",
+  "author": "Dani",
+  "version": "0.1.0",
+  "useBackend": false
+}
